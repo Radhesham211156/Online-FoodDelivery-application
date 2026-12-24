@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Food Delivery</title>
+  <link rel="stylesheet" href="/css/base.css">
+</head>
+<body>
+  <nav id="nav"></nav>
+  <header class="hero-wrap">
+    <div class="hero-inner">
+      <div>
+        <span class="pill">Fresh from local kitchens</span>
+        <h1>Hungry? Great food, right at your door.</h1>
+        <p>Browse restaurants near you, build your order in a few taps and follow it live until it arrives.</p>
+        <a class="cta" href="/pages/restaurants.html">Order now</a>
+        <a class="cta ghost" href="/pages/register.html">Partner with us</a>
+      </div>
+      <div class="plates" aria-hidden="true">
+        <span style="--i:0">🍛</span><span style="--i:1">🍕</span><span style="--i:2">🥗</span><span style="--i:3">🍜</span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <h2>Browse by category</h2>
+    <div class="pills" id="cats"></div>
+    <h2>Popular restaurants</h2>
+    <div class="grid" id="featured"></div>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Choose</h3><p>Pick a restaurant and add dishes to your cart.</p></div>
+      <div class="card" style="--i:1"><div class="num">2</div><h3>Checkout</h3><p>Select your address, apply a coupon and place the order.</p></div>
+      <div class="card" style="--i:2"><div class="num">3</div><h3>Track</h3><p>Watch the status change from placed to delivered.</p></div>
+    </div>
+    <section class="band">
+      <h2>Run a restaurant?</h2>
+      <p>Register as an owner, list your menu with photos and manage orders and sales from one dashboard.</p>
+      <a class="cta ghost" href="/pages/register.html">Register your restaurant</a>
+    </section>
+  </main>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>
